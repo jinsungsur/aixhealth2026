@@ -1,0 +1,41 @@
+---
+title: "Call for Papers"
+---
+
+## Submit Your Work
+
+We invite abstracts for oral and poster presentations at AI x Health 2026.
+
+[Submit →]([SUBMISSION_LINK]){.btn .btn-primary .btn-lg}
+
+## Topics of Interest
+
+- Clinical deployment of AI systems
+- Foundation models in medicine
+- [TOPIC_3]
+- [TOPIC_4]
+- [TOPIC_5]
+
+## Submission Guidelines
+
+- **Abstract length:** [N] words max
+- **Format:** [FORMAT_INSTRUCTIONS]
+- **Review:** Double-blind peer review by the program committee
+
+## Key Dates
+
+| Milestone | Date |
+|-----------|------|
+| Submissions open | [DATE] |
+| Submission deadline | [DATE] |
+| Author notifications | [DATE] |
+| Final version due | [DATE] |
+| Conference | April 23–24, 2026 |
+
+## Program Committee
+
+[COMMITTEE_LIST]
+
+## Questions?
+
+Email [CFP_EMAIL]

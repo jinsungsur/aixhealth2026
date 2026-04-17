@@ -1,0 +1,39 @@
+---
+title: "Sponsors"
+---
+
+## Our Supporters
+
+AI x Health 2026 is made possible by the generous support of the following organizations.
+
+### Platinum
+
+[LOGO_ROW]
+
+### Gold
+
+[LOGO_ROW]
+
+### Silver
+
+[LOGO_ROW]
+
+### Community Partners
+
+[LOGO_ROW]
+
+---
+
+## Become a Sponsor
+
+Interested in sponsoring? Download the [sponsor prospectus](assets/docs/sponsor-prospectus.pdf) or email [SPONSOR_EMAIL].
+
+### Tier Benefits
+
+| Benefit | Platinum | Gold | Silver |
+|---------|:--------:|:----:|:------:|
+| Logo on website | ✓ | ✓ | ✓ |
+| Logo in program | Full page | Half page | Quarter page |
+| Exhibit booth | ✓ | ✓ | — |
+| Complimentary registrations | [N] | [N] | [N] |
+| Speaking slot | ✓ | — | — |

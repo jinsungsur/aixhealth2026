@@ -1,0 +1,23 @@
+/* AI x Health 2026 — custom overrides */
+/* Colors, spacing, and typography tweaks live here.
+   Match brand palette from Conference.jpeg / Conference 2.jpeg posters once finalized. */
+
+:root {
+  /* JHU brand blue (placeholder — confirm against poster palette) */
+  --bs-primary: #002D72;
+  --bs-link-color: #002D72;
+}
+
+.navbar-brand {
+  font-weight: 600;
+}
+
+/* Hero spacing on landing page */
+h1.title {
+  margin-top: 1.5rem;
+}
+
+.btn-lg {
+  margin-right: 0.5rem;
+  margin-top: 0.5rem;
+}

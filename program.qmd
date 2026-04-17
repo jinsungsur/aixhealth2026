@@ -1,0 +1,35 @@
+---
+title: "Program"
+---
+
+## At a Glance
+
+[Download the printable program (PDF)](assets/docs/program.pdf)
+
+## Day 1 — Thursday, April 23, 2026
+
+| Time | Session | Speakers |
+|------|---------|----------|
+| 08:30 | Registration & Breakfast | — |
+| 09:00 | Opening Remarks | [SPEAKER] |
+| 09:30 | Keynote: [TITLE] | [SPEAKER] |
+| 10:30 | Break | — |
+| 11:00 | Panel: [TITLE] | [PANEL] |
+| 12:30 | Lunch | — |
+| 14:00 | [SESSION] | [SPEAKER] |
+| 17:30 | Reception | — |
+
+## Day 2 — Friday, April 24, 2026
+
+| Time | Session | Speakers |
+|------|---------|----------|
+| 09:00 | Keynote: [TITLE] | [SPEAKER] |
+| 10:30 | Break | — |
+| 11:00 | [SESSION] | [SPEAKER] |
+| 12:30 | Lunch & Poster Session | — |
+| 14:00 | [SESSION] | [SPEAKER] |
+| 16:30 | Closing Remarks | [SPEAKER] |
+
+---
+
+*Schedule subject to change. Last updated: [DATE].*
