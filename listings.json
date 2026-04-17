@@ -1,6 +1,15 @@
 [
   {
     "listing": "/speakers/index.html",
-    "items": []
+    "items": [
+      "/speakers/harold-lehmann.html",
+      "/speakers/ricky-mouser.html",
+      "/speakers/jose-a-martin.html",
+      "/speakers/luis-ahumada.html",
+      "/speakers/smisha-agarwal.html",
+      "/speakers/michael-rosen.html",
+      "/speakers/robert-stevens.html",
+      "/speakers/odia-kane.html"
+    ]
   }
 ]

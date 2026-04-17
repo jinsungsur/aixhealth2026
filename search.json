@@ -2,246 +2,435 @@
   {
     "objectID": "sponsors.html",
     "href": "sponsors.html",
-    "title": "Sponsors",
+    "title": "Organizers, Partners & Sponsors",
     "section": "",
-    "text": "AI x Health 2026 is made possible by the generous support of the following organizations.\n\n\n[LOGO_ROW]\n\n\n\n[LOGO_ROW]\n\n\n\n[LOGO_ROW]\n\n\n\n[LOGO_ROW]"
+    "text": "The AI x Health Conference is convened by five Johns Hopkins student and trainee organizations working across the School of Medicine, Bloomberg School of Public Health, School of Nursing, Carey Business School, and SAIS:\n\nPHAIS — Public Health AI Society\nDHS — Digital Health Society\nMedAI\nSOTAS\nAIC"
   },
   {
-    "objectID": "sponsors.html#our-supporters",
-    "href": "sponsors.html#our-supporters",
-    "title": "Sponsors",
+    "objectID": "sponsors.html#organized-by",
+    "href": "sponsors.html#organized-by",
+    "title": "Organizers, Partners & Sponsors",
     "section": "",
-    "text": "AI x Health 2026 is made possible by the generous support of the following organizations.\n\n\n[LOGO_ROW]\n\n\n\n[LOGO_ROW]\n\n\n\n[LOGO_ROW]\n\n\n\n[LOGO_ROW]"
+    "text": "The AI x Health Conference is convened by five Johns Hopkins student and trainee organizations working across the School of Medicine, Bloomberg School of Public Health, School of Nursing, Carey Business School, and SAIS:\n\nPHAIS — Public Health AI Society\nDHS — Digital Health Society\nMedAI\nSOTAS\nAIC"
   },
   {
-    "objectID": "sponsors.html#become-a-sponsor",
-    "href": "sponsors.html#become-a-sponsor",
-    "title": "Sponsors",
-    "section": "Become a Sponsor",
-    "text": "Become a Sponsor\nInterested in sponsoring? Download the sponsor prospectus or email [SPONSOR_EMAIL].\n\nTier Benefits\n\n\n\nBenefit\nPlatinum\nGold\nSilver\n\n\n\n\nLogo on website\n✓\n✓\n✓\n\n\nLogo in program\nFull page\nHalf page\nQuarter page\n\n\nExhibit booth\n✓\n✓\n—\n\n\nComplimentary registrations\n[N]\n[N]\n[N]\n\n\nSpeaking slot\n✓\n—\n—"
+    "objectID": "sponsors.html#sponsors",
+    "href": "sponsors.html#sponsors",
+    "title": "Organizers, Partners & Sponsors",
+    "section": "Sponsors",
+    "text": "Sponsors\n\nDSAI\nBSPH Student Assembly\nCentre of Social Concern"
   },
   {
-    "objectID": "registration.html",
-    "href": "registration.html",
-    "title": "Registration",
+    "objectID": "sponsors.html#partner-working-groups-featured-on-day-2-panel-c",
+    "href": "sponsors.html#partner-working-groups-featured-on-day-2-panel-c",
+    "title": "Organizers, Partners & Sponsors",
+    "section": "Partner Working Groups (featured on Day 2, Panel C)",
+    "text": "Partner Working Groups (featured on Day 2, Panel C)\n\nArmstrong AI — Armstrong Institute Center for Diagnostic Excellence\nCentre for Global Digital Health\nCDHAI — Center for Data-Driven Health & AI\nHBHI — Hopkins Business of Health Initiative"
+  },
+  {
+    "objectID": "sponsors.html#supporting-the-conference",
+    "href": "sponsors.html#supporting-the-conference",
+    "title": "Organizers, Partners & Sponsors",
+    "section": "Supporting the Conference",
+    "text": "Supporting the Conference\nInterested in sponsoring or co-hosting future AI x Health convenings? Contact the organizing committee at aihealthbluejay@gmail.com."
+  },
+  {
+    "objectID": "venue.html",
+    "href": "venue.html",
+    "title": "Venues",
     "section": "",
-    "text": "Register →"
+    "text": "The conference uses two Johns Hopkins venues — one per day."
   },
   {
-    "objectID": "registration.html#register-now",
-    "href": "registration.html#register-now",
-    "title": "Registration",
+    "objectID": "venue.html#day-1-son-auditorium",
+    "href": "venue.html#day-1-son-auditorium",
+    "title": "Venues",
+    "section": "Day 1 — SON Auditorium",
+    "text": "Day 1 — SON Auditorium\nThursday, April 23, 2026 School of Nursing, Johns Hopkins University Baltimore, MD\n\nCheck-in: SON entrance (9:00–9:30)\nSessions: SON Auditorium\nCatering (breakfast, lunch, reception): The Hub"
+  },
+  {
+    "objectID": "venue.html#day-2-sheldon-hall",
+    "href": "venue.html#day-2-sheldon-hall",
+    "title": "Venues",
+    "section": "Day 2 — Sheldon Hall",
+    "text": "Day 2 — Sheldon Hall\nFriday, April 24, 2026 Johns Hopkins University Baltimore, MD\n\nCheck-in: Daily Grind (9:30–10:00)\nSessions: Sheldon Hall\nCatering (lunch): Ekiben catering served at W2008"
+  },
+  {
+    "objectID": "venue.html#getting-to-johns-hopkins",
+    "href": "venue.html#getting-to-johns-hopkins",
+    "title": "Venues",
+    "section": "Getting to Johns Hopkins",
+    "text": "Getting to Johns Hopkins\n\nBy Air\n\nBaltimore/Washington International (BWI) — ~30 min to campus\nRonald Reagan Washington National (DCA) — ~1 hr 15 min to campus\n\n\n\nBy Train\nBaltimore Penn Station (Amtrak, MARC) — short taxi / light rail ride to campus.\n\n\nParking\nInformation for attendees driving to campus will be posted closer to the event."
+  },
+  {
+    "objectID": "venue.html#accessibility",
+    "href": "venue.html#accessibility",
+    "title": "Venues",
+    "section": "Accessibility",
+    "text": "Accessibility\nFor accommodation requests, please contact aihealthbluejay@gmail.com at least two weeks before the conference."
+  },
+  {
+    "objectID": "venue.html#lodging",
+    "href": "venue.html#lodging",
+    "title": "Venues",
+    "section": "Lodging",
+    "text": "Lodging\nBaltimore has a range of hotels near Johns Hopkins campuses. A curated list will be posted closer to the event. For questions about group rates or recommended hotels, email aihealthbluejay@gmail.com."
+  },
+  {
+    "objectID": "speakers/robert-stevens.html",
+    "href": "speakers/robert-stevens.html",
+    "title": "Robert Stevens",
     "section": "",
-    "text": "Register →"
+    "text": "Day 1 · Thursday, April 23 · 1:05 – 2:05 pm · SON Auditorium\nBio pending."
   },
   {
-    "objectID": "registration.html#pricing",
-    "href": "registration.html#pricing",
-    "title": "Registration",
-    "section": "Pricing",
-    "text": "Pricing\n\n\n\nCategory\nEarly Bird (by [DATE])\nRegular\nOn-Site\n\n\n\n\nFaculty / Industry\n$[PRICE]\n$[PRICE]\n$[PRICE]\n\n\nPostdoc / Trainee\n$[PRICE]\n$[PRICE]\n$[PRICE]\n\n\nStudent\n$[PRICE]\n$[PRICE]\n$[PRICE]\n\n\nJHU Affiliate\n[PRICE]\n[PRICE]\n[PRICE]"
+    "objectID": "speakers/robert-stevens.html#keynote-ai-as-a-teammate",
+    "href": "speakers/robert-stevens.html#keynote-ai-as-a-teammate",
+    "title": "Robert Stevens",
+    "section": "",
+    "text": "Day 1 · Thursday, April 23 · 1:05 – 2:05 pm · SON Auditorium\nBio pending."
   },
   {
-    "objectID": "registration.html#whats-included",
-    "href": "registration.html#whats-included",
-    "title": "Registration",
-    "section": "What’s Included",
-    "text": "What’s Included\n\nFull access to both days of programming\nBreakfast, lunch, and coffee breaks\nNetworking reception (Day 1 evening)\nConference program and materials"
+    "objectID": "speakers/robert-stevens.html#also-appearing",
+    "href": "speakers/robert-stevens.html#also-appearing",
+    "title": "Robert Stevens",
+    "section": "Also Appearing",
+    "text": "Also Appearing\n\nPanel A — From Pilot to Practice (Day 1, 3:35 – 4:35 pm)"
   },
   {
-    "objectID": "registration.html#deadlines",
-    "href": "registration.html#deadlines",
-    "title": "Registration",
-    "section": "Deadlines",
-    "text": "Deadlines\n\nEarly bird registration closes: [DATE]\nRegular registration closes: [DATE]\nAbstract / poster submission: [DATE] (see Call for Papers)"
+    "objectID": "speakers/odia-kane.html",
+    "href": "speakers/odia-kane.html",
+    "title": "Odia Kane",
+    "section": "",
+    "text": "Odia Kane, PhD, MPH (she/her) is a joint Postdoctoral Fellow at the Berman Institute of Bioethics and Institute for Assured Autonomy (Exploration Robotics Lab). She received her PhD in Health Policy and Management with a Concentration in Bioethics and Health Policy from Johns Hopkins where she…\n[Full bio truncated in source brochure — pending final text.]"
   },
   {
-    "objectID": "registration.html#cancellation-policy",
-    "href": "registration.html#cancellation-policy",
-    "title": "Registration",
-    "section": "Cancellation Policy",
-    "text": "Cancellation Policy\n[POLICY_TEXT]"
+    "objectID": "speakers/odia-kane.html#bio",
+    "href": "speakers/odia-kane.html#bio",
+    "title": "Odia Kane",
+    "section": "",
+    "text": "Odia Kane, PhD, MPH (she/her) is a joint Postdoctoral Fellow at the Berman Institute of Bioethics and Institute for Assured Autonomy (Exploration Robotics Lab). She received her PhD in Health Policy and Management with a Concentration in Bioethics and Health Policy from Johns Hopkins where she…\n[Full bio truncated in source brochure — pending final text.]"
   },
   {
-    "objectID": "registration.html#questions",
-    "href": "registration.html#questions",
-    "title": "Registration",
-    "section": "Questions?",
-    "text": "Questions?\nEmail [REGISTRATION_EMAIL]"
+    "objectID": "speakers/odia-kane.html#appearing-on",
+    "href": "speakers/odia-kane.html#appearing-on",
+    "title": "Odia Kane",
+    "section": "Appearing On",
+    "text": "Appearing On\n\nBJDF Panel: State of AI at Hopkins — representing Berman Institute of Bioethics (Day 2, 10:15 am – 12:00 pm · Sheldon Hall)\nPanel B — Who Decides When the AI Decides? (Day 2, 2:15 – 3:15 pm · Sheldon Hall)"
+  },
+  {
+    "objectID": "speakers/luis-ahumada.html",
+    "href": "speakers/luis-ahumada.html",
+    "title": "Luis Ahumada",
+    "section": "",
+    "text": "Day 2 · Friday, April 24 · 1:40 – 2:10 pm · Sheldon Hall\nBio pending."
+  },
+  {
+    "objectID": "speakers/luis-ahumada.html#keynote-ai-in-clinical-practice-surgical-innovation",
+    "href": "speakers/luis-ahumada.html#keynote-ai-in-clinical-practice-surgical-innovation",
+    "title": "Luis Ahumada",
+    "section": "",
+    "text": "Day 2 · Friday, April 24 · 1:40 – 2:10 pm · Sheldon Hall\nBio pending."
+  },
+  {
+    "objectID": "speakers/luis-ahumada.html#also-appearing",
+    "href": "speakers/luis-ahumada.html#also-appearing",
+    "title": "Luis Ahumada",
+    "section": "Also Appearing",
+    "text": "Also Appearing\n\nPanel B — Who Decides When the AI Decides? (Day 2, 2:15 – 3:15 pm)"
   },
   {
     "objectID": "speakers/index.html",
     "href": "speakers/index.html",
-    "title": "Speakers",
+    "title": "Speakers, Panelists & Moderators",
     "section": "",
-    "text": "Our 2026 speakers span academic medicine, AI research, industry, and policy.\n\n\n\n\n\n\n\n\nNo matching items"
+    "text": "Our 2026 speakers and panelists span the Johns Hopkins schools of Medicine, Public Health, Nursing, Business, and Bioethics — plus visiting experts on clinical deployment, governance, and global health. Short bios below; additional panelists are listed in the Program.\n\n\n\n\n\n\n    \n      \n      \n    \n\n\n\n\n\n\n\nHarold Lehmann\n\n\nPanelist — Day 2, Panel B\n\n\n\nPanel B\n\n\n\n\n\n\n\n\n\n\nRicky Mouser\n\n\nPanelist — Day 2, Panel B\n\n\n\nPanel B\n\n\n\n\n\n\n\n\n\n\nJose A. Martin\n\n\nPanelist — Day 1, Panel A\n\n\n\nPanel A\n\n\n\n\n\n\n\n\n\n\nLuis Ahumada\n\n\nKeynote 5 — AI in Clinical Practice & Surgical Innovation\n\n\n\nDay 2 Keynote\n\nPanel B\n\n\n\n\n\n\n\n\n\n\nSmisha Agarwal\n\n\nKeynote 4 — AI in Limited Resource Settings\n\n\n\nDay 2 Keynote\n\nPanel B\n\n\n\n\n\n\n\n\n\n\nMichael Rosen\n\n\nKeynote 3 — AI as an Ethics Driver\n\n\n\nDay 1 Keynote\n\nPanel A\n\n\n\n\n\n\n\n\n\n\nRobert Stevens\n\n\nKeynote 1 — AI as a Teammate\n\n\n\nDay 1 Keynote\n\nPanel A\n\n\n\n\n\n\n\n\n\n\nOdia Kane\n\n\nBJDF Panel (Berman Institute) · Panel B panelist\n\n\n\nBJDF Panel\n\nPanel B\n\n\n\n\n\n\nNo matching items"
   },
   {
-    "objectID": "about.html",
-    "href": "about.html",
-    "title": "About",
+    "objectID": "speakers/david-rastall.html",
+    "href": "speakers/david-rastall.html",
+    "title": "David Rastall",
     "section": "",
-    "text": "[CONFERENCE_DESCRIPTION — 2–3 paragraphs on mission, scope, audience]"
+    "text": "David Rastall, DO, PhD, is a neurologist and AI leader at Johns Hopkins University, where he serves as Lead for Artificial Intelligence Innovation at the Armstrong Institute Center for Diagnostic Excellence and is Founder of the MAX Lab. His work examines how AI systems behave in real-world…\n[Full bio truncated in source brochure — pending final text.]"
   },
   {
-    "objectID": "about.html#the-conference",
-    "href": "about.html#the-conference",
-    "title": "About",
+    "objectID": "speakers/david-rastall.html#bio",
+    "href": "speakers/david-rastall.html#bio",
+    "title": "David Rastall",
     "section": "",
-    "text": "[CONFERENCE_DESCRIPTION — 2–3 paragraphs on mission, scope, audience]"
+    "text": "David Rastall, DO, PhD, is a neurologist and AI leader at Johns Hopkins University, where he serves as Lead for Artificial Intelligence Innovation at the Armstrong Institute Center for Diagnostic Excellence and is Founder of the MAX Lab. His work examines how AI systems behave in real-world…\n[Full bio truncated in source brochure — pending final text.]"
   },
   {
-    "objectID": "about.html#organizers",
-    "href": "about.html#organizers",
-    "title": "About",
-    "section": "Organizers",
-    "text": "Organizers\n[ORGANIZER_LIST — names, titles, affiliations]"
-  },
-  {
-    "objectID": "about.html#host-institutions",
-    "href": "about.html#host-institutions",
-    "title": "About",
-    "section": "Host Institutions",
-    "text": "Host Institutions\n\nJohns Hopkins University\n[CO_HOSTS]"
-  },
-  {
-    "objectID": "about.html#contact",
-    "href": "about.html#contact",
-    "title": "About",
-    "section": "Contact",
-    "text": "Contact\nFor questions: [CONTACT_EMAIL]"
-  },
-  {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "AI x Health Conference 2026",
-    "section": "",
-    "text": "A two-day convening at Johns Hopkins University on the frontier of artificial intelligence in health and medicine.\n\n\n\nApril 23–24, 2026\n\n\n\n[VENUE_NAME] Baltimore, Maryland\n\n\nRegister → View Program →"
-  },
-  {
-    "objectID": "index.html#conference_tagline",
-    "href": "index.html#conference_tagline",
-    "title": "AI x Health Conference 2026",
-    "section": "",
-    "text": "A two-day convening at Johns Hopkins University on the frontier of artificial intelligence in health and medicine.\n\n\n\nApril 23–24, 2026\n\n\n\n[VENUE_NAME] Baltimore, Maryland\n\n\nRegister → View Program →"
-  },
-  {
-    "objectID": "index.html#highlights",
-    "href": "index.html#highlights",
-    "title": "AI x Health Conference 2026",
-    "section": "Highlights",
-    "text": "Highlights\n\n[N] keynote speakers from academia, industry, and clinical practice\n[N] breakout sessions across AI research, clinical deployment, and policy\nStudent poster session — [SUBMISSION_DEADLINE]\nNetworking reception — evening of Day 1\n\nLearn more about the conference →"
+    "objectID": "speakers/david-rastall.html#appearing-on",
+    "href": "speakers/david-rastall.html#appearing-on",
+    "title": "David Rastall",
+    "section": "Appearing On",
+    "text": "Appearing On\n\nPanel A — From Pilot to Practice (Day 1, 3:35 – 4:35 pm · SON Auditorium)"
   },
   {
     "objectID": "program.html",
     "href": "program.html",
     "title": "Program",
     "section": "",
-    "text": "Download the printable program (PDF)"
-  },
-  {
-    "objectID": "program.html#at-a-glance",
-    "href": "program.html#at-a-glance",
-    "title": "Program",
-    "section": "",
-    "text": "Download the printable program (PDF)"
+    "text": "A two-day, cross-school summit on AI in health and medicine at Johns Hopkins. Schedule last updated 2026-04-17."
   },
   {
     "objectID": "program.html#day-1-thursday-april-23-2026",
     "href": "program.html#day-1-thursday-april-23-2026",
     "title": "Program",
     "section": "Day 1 — Thursday, April 23, 2026",
-    "text": "Day 1 — Thursday, April 23, 2026\n\n\n\nTime\nSession\nSpeakers\n\n\n\n\n08:30\nRegistration & Breakfast\n—\n\n\n09:00\nOpening Remarks\n[SPEAKER]\n\n\n09:30\nKeynote: [TITLE]\n[SPEAKER]\n\n\n10:30\nBreak\n—\n\n\n11:00\nPanel: [TITLE]\n[PANEL]\n\n\n12:30\nLunch\n—\n\n\n14:00\n[SESSION]\n[SPEAKER]\n\n\n17:30\nReception\n—"
+    "text": "Day 1 — Thursday, April 23, 2026\nTheme: State of AI at Johns Hopkins Venue: SON Auditorium · catering at The Hub\n\n\n\nTime\nSession\nLead / Location\n\n\n\n\n9:00 – 9:30\nRegistration & Check-In\nSON entrance\n\n\n9:30 – 10:00\nBreakfast & Networking\nThe Hub\n\n\n10:00 – 10:10\nWelcome & Opening Remarks\nBrian Caffo\n\n\n10:10 – 11:45\nBJDF Working Group: Learning with AI\nFacilitator: Koumudi\n\n\n11:45 – 12:00\nSummary & Key Takeaways\n—\n\n\n12:00 – 1:00\nLunch\nThe Hub\n\n\n1:00 – 1:05\nWelcome Back & Session Introduction\nModerator: Jin-sung Sur\n\n\n1:05 – 2:05\nKeynote 1 — AI as a Teammate\nRobert Stevens\n\n\n2:05 – 2:25\nBreak\n—\n\n\n2:25 – 2:55\nKeynote 2 — AI as a Decision System\nDaniel Byrne\n\n\n2:55 – 3:00\nBreak\n—\n\n\n3:00 – 3:30\nKeynote 3 — AI as an Ethics Driver\nMichael Rosen\n\n\n3:30 – 3:35\nBreak\n—\n\n\n3:35 – 4:35\nPanel A — From Pilot to Practice\nModerator: Hongrui Liu\n\n\n4:35 – 4:50\nDay 1 Closing Remarks\nAnthony Leung\n\n\n4:50 – 5:50\nNetworking Reception\nThe Hub\n\n\n\n\nPanel A — From Pilot to Practice\n\nCross-cutting discussion on regulatory friction, clinician trust, EHR integration, and what Hopkins can do to shorten the translational runway. Builds on all four keynote themes.\n\nModerator: Hongrui Liu\nPanelists: Robert Stevens · Daniel Byrne · Michael Rosen · Nestoras Mathioudakis · Jose A Martin · David Rastall"
   },
   {
     "objectID": "program.html#day-2-friday-april-24-2026",
     "href": "program.html#day-2-friday-april-24-2026",
     "title": "Program",
     "section": "Day 2 — Friday, April 24, 2026",
-    "text": "Day 2 — Friday, April 24, 2026\n\n\n\nTime\nSession\nSpeakers\n\n\n\n\n09:00\nKeynote: [TITLE]\n[SPEAKER]\n\n\n10:30\nBreak\n—\n\n\n11:00\n[SESSION]\n[SPEAKER]\n\n\n12:30\nLunch & Poster Session\n—\n\n\n14:00\n[SESSION]\n[SPEAKER]\n\n\n16:30\nClosing Remarks\n[SPEAKER]\n\n\n\n\nSchedule subject to change. Last updated: [DATE]."
+    "text": "Day 2 — Friday, April 24, 2026\nTheme: Working Groups · Thematic Panels Venue: Sheldon Hall · catering at W2008 · check-in at Daily Grind\n\n\n\nTime\nSession\nLead / Location\n\n\n\n\n9:30 – 10:00\nArrival & Check-In\nDaily Grind\n\n\n10:00 – 10:15\nWelcome & Day 2 Overview\n[Conference Organizer — TBD]\n\n\n10:15 – 12:00\nBJDF Panel: State of AI at Hopkins\nModerator: Emaan Rashidi\n\n\n12:00 – 1:00\nLunch\nEkiben · W2008\n\n\n1:00 – 1:05\nWelcome Back & Panel Session Intro\nModerator: Jin-sung Sur\n\n\n1:05 – 1:35\nKeynote 4 — AI in Limited Resource Settings\nSmisha Agarwal\n\n\n1:35 – 1:40\nBreak\n—\n\n\n1:40 – 2:10\nKeynote 5 — AI in Clinical Practice & Surgery\nLuis Ahumada\n\n\n2:10 – 2:15\nBreak\n—\n\n\n2:15 – 3:15\nPanel B — Who Decides When the AI Decides?\nModerator: [TBD]\n\n\n3:15 – 3:25\nBreak\n—\n\n\n3:25 – 4:45\nPanel C — Hopkins AI Working Groups Showcase\nModerator: Chiara Barbati\n\n\n4:45 – 5:00\nConference Closing Remarks\nKwabena Aninkora\n\n\n\n\nBJDF Panel — State of AI at Hopkins\n\nOne representative per Hopkins school discusses current AI initiatives, opportunities, and challenges within their division. An Idea Tank live poll runs concurrently; responses feed into the Day 2 working-group discussions.\n\nModerator: Emaan Rashidi · ~12 min per panelist + open Q&A\n\n\n\nRepresentative\nSchool\n\n\n\n\nPaul Walsh\nCarey Business School\n\n\nRosemary Morgan\nBloomberg School of Public Health\n\n\nCeline Green\nBloomberg School of Public Health\n\n\nOlga Belogolova\nSchool of Advanced International Studies\n\n\nKatherine Chretien\nSchool of Medicine\n\n\nOdia Kane\nBerman Institute of Bioethics\n\n\nShawna Mudd\nSchool of Nursing\n\n\nLeigh Montego\nSchool of Nursing\n\n\nTerra Gargano\nSchool of Education\n\n\n\n\n\nPanel B — Who Decides When the AI Decides?\n\nAccountability in AI-assisted clinical judgment. Explores liability, override protocols, informed consent, and institutional governance when AI contributes to care decisions. Follows Agarwal’s keynote on limited-resource settings; sets the stage for Panel C.\n\nModerator: [TBD] · 45 min discussion + 15 min Q&A\nPanelists: Ricky Mouser · Smisha Agarwal · Risa Wolf · Odia Kane · Luis Ahumada · Harold Lehmann\n\n\nPanel C — Hopkins AI Working Groups Showcase\n\nRepresentatives from Hopkins’ key AI-focused working groups share current initiatives, ongoing work, and areas for cross-group collaboration. Brief spotlight per group, then open discussion.\n\nModerator: Chiara Barbati · ~10 min per group + 20 min open Q&A\n\n\n\n\n\n\n\nWorking Group\nFocus\n\n\n\n\nArmstrong AI (Rep: Shannon)\nAI innovation and diagnostic excellence initiatives out of the Armstrong Institute\n\n\nCentre for Global Digital Health\nGlobal digital health delivery, systems strengthening, mobile-health research\n\n\nCDHAI — Center for Data-Driven Health & AI\nData science and AI applications advancing clinical care and operations\n\n\nHBHI — Hopkins Business of Health Initiative\nCross-school collaboration on health economics, policy, and the business of health\n\n\n\n\nPrintable program will be posted closer to the event."
   },
   {
-    "objectID": "venue.html",
-    "href": "venue.html",
-    "title": "Venue, Travel & Lodging",
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "AI x Health Conference",
     "section": "",
-    "text": "[VENUE_NAME] [STREET_ADDRESS] Baltimore, MD [ZIP]\nView on Google Maps"
+    "text": "Johns Hopkins University · April 2026\n\n\n\n\nApril 23–24, 2026 · SON Auditorium (Day 1) · Sheldon Hall (Day 2)\n\nA cross-school Johns Hopkins summit bringing together researchers, faculty, clinicians, and innovators from across the university.\nRSVP → View Program →"
   },
   {
-    "objectID": "venue.html#venue",
-    "href": "venue.html#venue",
-    "title": "Venue, Travel & Lodging",
+    "objectID": "index.html#about-the-summit",
+    "href": "index.html#about-the-summit",
+    "title": "AI x Health Conference",
+    "section": "About the Summit",
+    "text": "About the Summit\nHosted by the Public Health AI Society, Digital Health Society, Med AI, SOTAS, and AIC, the summit brings together researchers, faculty, clinicians, and innovators from across Johns Hopkins.\n\nDay 1 surveys current AI work at Hopkins through a working group and keynote addresses.\nDay 2 turns outward to cross-school governance questions and working-group showcases."
+  },
+  {
+    "objectID": "index.html#at-a-glance",
+    "href": "index.html#at-a-glance",
+    "title": "AI x Health Conference",
+    "section": "At a Glance",
+    "text": "At a Glance\n\n\nDay 1 — Thursday, April 23\nSON Auditorium · The Hub (catering)\nState of AI at Johns Hopkins — BJDF working group, three keynotes, and Panel A on moving AI from pilot to practice.\nDay 1 schedule →\n\n\nDay 2 — Friday, April 24\nSheldon Hall · W2008 (catering)\nCross-school governance — BJDF Panel with one representative per Hopkins school, two keynotes, Panel B on AI accountability, and Panel C showcasing Hopkins AI working groups.\nDay 2 schedule →"
+  },
+  {
+    "objectID": "index.html#featured-keynotes",
+    "href": "index.html#featured-keynotes",
+    "title": "AI x Health Conference",
+    "section": "Featured Keynotes",
+    "text": "Featured Keynotes\nFive keynote speakers across two days:\n\nRobert Stevens — AI as a Teammate\nDaniel Byrne — AI as a Decision System\nMichael Rosen — AI as an Ethics Driver\nSmisha Agarwal — AI in Limited Resource Settings\nLuis Ahumada — AI in Clinical Practice & Surgery\n\nSee all speakers →"
+  },
+  {
+    "objectID": "index.html#organized-sponsored-by",
+    "href": "index.html#organized-sponsored-by",
+    "title": "AI x Health Conference",
+    "section": "Organized & Sponsored By",
+    "text": "Organized & Sponsored By\n\nOrganized by: PHAIS · DHS · MedAI · SOTAS · AIC Sponsored by: DSAI · BSPH Student Assembly · Centre of Social Concern\n\nContact us · aihealthbluejay@gmail.com"
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About the Conference",
     "section": "",
-    "text": "[VENUE_NAME] [STREET_ADDRESS] Baltimore, MD [ZIP]\nView on Google Maps"
+    "text": "The AI x Health Conference is a cross-school collaboration hosted by the Public Health AI Society, Digital Health Society, Med AI, SOTAS, and AIC. The summit brings together researchers, faculty, clinicians, and innovators from across Johns Hopkins.\n\nDay 1 surveys current AI work at Hopkins through a working group and keynote addresses.\nDay 2 turns outward to cross-school governance questions and working-group showcases."
   },
   {
-    "objectID": "venue.html#getting-there",
-    "href": "venue.html#getting-there",
-    "title": "Venue, Travel & Lodging",
-    "section": "Getting There",
-    "text": "Getting There\n\nBy Air\nBaltimore/Washington International Airport (BWI) is ~30 min from the venue. Ronald Reagan Washington National (DCA) is ~1 hr 15 min.\n\n\nBy Train\nBaltimore Penn Station (Amtrak, MARC) — ~[N] min to venue by taxi or light rail.\n\n\nParking\n[PARKING_INFO]"
-  },
-  {
-    "objectID": "venue.html#recommended-lodging",
-    "href": "venue.html#recommended-lodging",
-    "title": "Venue, Travel & Lodging",
-    "section": "Recommended Lodging",
-    "text": "Recommended Lodging\n\n\n\nHotel\nDistance\nApprox. Rate\nBooking\n\n\n\n\n[HOTEL_1]\n[X] min walk\n$[RATE]\n[LINK]\n\n\n[HOTEL_2]\n[X] min walk\n$[RATE]\n[LINK]\n\n\n\nRoom block deadline: [DATE]"
-  },
-  {
-    "objectID": "venue.html#dining-near-the-venue",
-    "href": "venue.html#dining-near-the-venue",
-    "title": "Venue, Travel & Lodging",
-    "section": "Dining Near the Venue",
-    "text": "Dining Near the Venue\n[LOCAL_RECOMMENDATIONS]"
-  },
-  {
-    "objectID": "cfp.html",
-    "href": "cfp.html",
-    "title": "Call for Papers",
+    "objectID": "about.html#mission",
+    "href": "about.html#mission",
+    "title": "About the Conference",
     "section": "",
-    "text": "We invite abstracts for oral and poster presentations at AI x Health 2026.\nSubmit →"
+    "text": "The AI x Health Conference is a cross-school collaboration hosted by the Public Health AI Society, Digital Health Society, Med AI, SOTAS, and AIC. The summit brings together researchers, faculty, clinicians, and innovators from across Johns Hopkins.\n\nDay 1 surveys current AI work at Hopkins through a working group and keynote addresses.\nDay 2 turns outward to cross-school governance questions and working-group showcases."
   },
   {
-    "objectID": "cfp.html#submit-your-work",
-    "href": "cfp.html#submit-your-work",
-    "title": "Call for Papers",
+    "objectID": "about.html#two-days-one-conversation",
+    "href": "about.html#two-days-one-conversation",
+    "title": "About the Conference",
+    "section": "Two Days, One Conversation",
+    "text": "Two Days, One Conversation\n\nDay 1 — State of AI at Johns Hopkins\nThursday, April 23 · SON Auditorium\nDay 1 opens with the BJDF Working Group on Learning with AI, followed by three keynote frames for AI in clinical practice:\n\nAI as a Teammate (Robert Stevens)\nAI as a Decision System (Daniel Byrne)\nAI as an Ethics Driver (Michael Rosen)\n\nThe day closes with Panel A — From Pilot to Practice, a cross-cutting discussion on regulatory friction, clinician trust, EHR integration, and what Hopkins can do to shorten the translational runway.\n\n\nDay 2 — Cross-School Governance & Working Groups\nFriday, April 24 · Sheldon Hall\nDay 2 opens with the BJDF Panel — one representative from each Hopkins school speaking to current AI initiatives and challenges in their division. An Idea Tank live poll runs concurrently, feeding into the afternoon’s discussions.\nAfternoon programming: two keynotes (Smisha Agarwal on limited-resource settings; Luis Ahumada on clinical practice & surgical innovation), Panel B — Who Decides When the AI Decides? on AI accountability, and Panel C showcasing four Hopkins AI working groups."
+  },
+  {
+    "objectID": "about.html#organizers",
+    "href": "about.html#organizers",
+    "title": "About the Conference",
+    "section": "Organizers",
+    "text": "Organizers\nOrganized by five Johns Hopkins student & trainee organizations:\n\n\n\nAbbreviation\nOrganization\n\n\n\n\nPHAIS\nPublic Health AI Society\n\n\nDHS\nDigital Health Society\n\n\nMedAI\nMed AI\n\n\nSOTAS\nSOTAS\n\n\nAIC\nAIC"
+  },
+  {
+    "objectID": "about.html#sponsors-partners",
+    "href": "about.html#sponsors-partners",
+    "title": "About the Conference",
+    "section": "Sponsors & Partners",
+    "text": "Sponsors & Partners\n\nDSAI\nBSPH Student Assembly\nCentre of Social Concern"
+  },
+  {
+    "objectID": "about.html#moderators",
+    "href": "about.html#moderators",
+    "title": "About the Conference",
+    "section": "Moderators",
+    "text": "Moderators\nKoumudi · Jin-sung Sur · Hongrui Liu · Emaan Rashidi · Chiara Barbati"
+  },
+  {
+    "objectID": "about.html#contact",
+    "href": "about.html#contact",
+    "title": "About the Conference",
+    "section": "Contact",
+    "text": "Contact\nGeneral inquiries, speaker coordination, and press: aihealthbluejay@gmail.com"
+  },
+  {
+    "objectID": "speakers/daniel-byrne.html",
+    "href": "speakers/daniel-byrne.html",
+    "title": "Daniel Byrne",
     "section": "",
-    "text": "We invite abstracts for oral and poster presentations at AI x Health 2026.\nSubmit →"
+    "text": "Day 1 · Thursday, April 23 · 2:25 – 2:55 pm · SON Auditorium\nBio pending."
   },
   {
-    "objectID": "cfp.html#topics-of-interest",
-    "href": "cfp.html#topics-of-interest",
-    "title": "Call for Papers",
-    "section": "Topics of Interest",
-    "text": "Topics of Interest\n\nClinical deployment of AI systems\nFoundation models in medicine\n[TOPIC_3]\n[TOPIC_4]\n[TOPIC_5]"
+    "objectID": "speakers/daniel-byrne.html#keynote-ai-as-a-decision-system",
+    "href": "speakers/daniel-byrne.html#keynote-ai-as-a-decision-system",
+    "title": "Daniel Byrne",
+    "section": "",
+    "text": "Day 1 · Thursday, April 23 · 2:25 – 2:55 pm · SON Auditorium\nBio pending."
   },
   {
-    "objectID": "cfp.html#submission-guidelines",
-    "href": "cfp.html#submission-guidelines",
-    "title": "Call for Papers",
-    "section": "Submission Guidelines",
-    "text": "Submission Guidelines\n\nAbstract length: [N] words max\nFormat: [FORMAT_INSTRUCTIONS]\nReview: Double-blind peer review by the program committee"
+    "objectID": "speakers/daniel-byrne.html#also-appearing",
+    "href": "speakers/daniel-byrne.html#also-appearing",
+    "title": "Daniel Byrne",
+    "section": "Also Appearing",
+    "text": "Also Appearing\n\nPanel A — From Pilot to Practice (Day 1, 3:35 – 4:35 pm)"
   },
   {
-    "objectID": "cfp.html#key-dates",
-    "href": "cfp.html#key-dates",
-    "title": "Call for Papers",
+    "objectID": "speakers/harold-lehmann.html",
+    "href": "speakers/harold-lehmann.html",
+    "title": "Harold Lehmann",
+    "section": "",
+    "text": "Harold Lehmann is a general pediatrician with doctoral training in biomedical informatics. He was the founding director of the JH informatics training programs, 2000–2020, which involved creating the Public Health Informatics Certificate. He is currently the informatics lead for the JH PCORnet PaTH…\n[Full bio truncated in source brochure — pending final text.]"
+  },
+  {
+    "objectID": "speakers/harold-lehmann.html#bio",
+    "href": "speakers/harold-lehmann.html#bio",
+    "title": "Harold Lehmann",
+    "section": "",
+    "text": "Harold Lehmann is a general pediatrician with doctoral training in biomedical informatics. He was the founding director of the JH informatics training programs, 2000–2020, which involved creating the Public Health Informatics Certificate. He is currently the informatics lead for the JH PCORnet PaTH…\n[Full bio truncated in source brochure — pending final text.]"
+  },
+  {
+    "objectID": "speakers/harold-lehmann.html#appearing-on",
+    "href": "speakers/harold-lehmann.html#appearing-on",
+    "title": "Harold Lehmann",
+    "section": "Appearing On",
+    "text": "Appearing On\n\nPanel B — Who Decides When the AI Decides? (Day 2, 2:15 – 3:15 pm · Sheldon Hall)"
+  },
+  {
+    "objectID": "speakers/jose-a-martin.html",
+    "href": "speakers/jose-a-martin.html",
+    "title": "Jose A. Martin",
+    "section": "",
+    "text": "Dr. Martin is a healthcare executive, entrepreneur, board member, and advisor with 25+ years of international experience leading innovation at the intersection of medicine, technology, and business.\nMedical doctor (Allergy & Immunology) and Kellogg MBA, combining clinical background, strategic…\n[Full bio truncated in source brochure — pending final text.]"
+  },
+  {
+    "objectID": "speakers/jose-a-martin.html#bio",
+    "href": "speakers/jose-a-martin.html#bio",
+    "title": "Jose A. Martin",
+    "section": "",
+    "text": "Dr. Martin is a healthcare executive, entrepreneur, board member, and advisor with 25+ years of international experience leading innovation at the intersection of medicine, technology, and business.\nMedical doctor (Allergy & Immunology) and Kellogg MBA, combining clinical background, strategic…\n[Full bio truncated in source brochure — pending final text.]"
+  },
+  {
+    "objectID": "speakers/jose-a-martin.html#appearing-on",
+    "href": "speakers/jose-a-martin.html#appearing-on",
+    "title": "Jose A. Martin",
+    "section": "Appearing On",
+    "text": "Appearing On\n\nPanel A — From Pilot to Practice (Day 1, 3:35 – 4:35 pm · SON Auditorium)"
+  },
+  {
+    "objectID": "speakers/michael-rosen.html",
+    "href": "speakers/michael-rosen.html",
+    "title": "Michael Rosen",
+    "section": "",
+    "text": "Day 1 · Thursday, April 23 · 3:00 – 3:30 pm · SON Auditorium\nBio pending."
+  },
+  {
+    "objectID": "speakers/michael-rosen.html#keynote-ai-as-an-ethics-driver",
+    "href": "speakers/michael-rosen.html#keynote-ai-as-an-ethics-driver",
+    "title": "Michael Rosen",
+    "section": "",
+    "text": "Day 1 · Thursday, April 23 · 3:00 – 3:30 pm · SON Auditorium\nBio pending."
+  },
+  {
+    "objectID": "speakers/michael-rosen.html#also-appearing",
+    "href": "speakers/michael-rosen.html#also-appearing",
+    "title": "Michael Rosen",
+    "section": "Also Appearing",
+    "text": "Also Appearing\n\nPanel A — From Pilot to Practice (Day 1, 3:35 – 4:35 pm)"
+  },
+  {
+    "objectID": "speakers/ricky-mouser.html",
+    "href": "speakers/ricky-mouser.html",
+    "title": "Ricky Mouser",
+    "section": "",
+    "text": "Ricky Mouser is a Hecht-Levi Fellow at the Johns Hopkins Berman Institute of Bioethics. As a philosopher and applied statistician by training, he studies the social micropractices of AI research — the tiny, widespread conventions shaping development choices at a level most engineers don’t consider…\n[Full bio truncated in source brochure — pending final text.]"
+  },
+  {
+    "objectID": "speakers/ricky-mouser.html#bio",
+    "href": "speakers/ricky-mouser.html#bio",
+    "title": "Ricky Mouser",
+    "section": "",
+    "text": "Ricky Mouser is a Hecht-Levi Fellow at the Johns Hopkins Berman Institute of Bioethics. As a philosopher and applied statistician by training, he studies the social micropractices of AI research — the tiny, widespread conventions shaping development choices at a level most engineers don’t consider…\n[Full bio truncated in source brochure — pending final text.]"
+  },
+  {
+    "objectID": "speakers/ricky-mouser.html#appearing-on",
+    "href": "speakers/ricky-mouser.html#appearing-on",
+    "title": "Ricky Mouser",
+    "section": "Appearing On",
+    "text": "Appearing On\n\nPanel B — Who Decides When the AI Decides? (Day 2, 2:15 – 3:15 pm · Sheldon Hall)"
+  },
+  {
+    "objectID": "speakers/smisha-agarwal.html",
+    "href": "speakers/smisha-agarwal.html",
+    "title": "Smisha Agarwal",
+    "section": "",
+    "text": "Day 2 · Friday, April 24 · 1:05 – 1:35 pm · Sheldon Hall\nBio pending."
+  },
+  {
+    "objectID": "speakers/smisha-agarwal.html#keynote-ai-in-limited-resource-settings",
+    "href": "speakers/smisha-agarwal.html#keynote-ai-in-limited-resource-settings",
+    "title": "Smisha Agarwal",
+    "section": "",
+    "text": "Day 2 · Friday, April 24 · 1:05 – 1:35 pm · Sheldon Hall\nBio pending."
+  },
+  {
+    "objectID": "speakers/smisha-agarwal.html#also-appearing",
+    "href": "speakers/smisha-agarwal.html#also-appearing",
+    "title": "Smisha Agarwal",
+    "section": "Also Appearing",
+    "text": "Also Appearing\n\nPanel B — Who Decides When the AI Decides? (Day 2, 2:15 – 3:15 pm)"
+  },
+  {
+    "objectID": "registration.html",
+    "href": "registration.html",
+    "title": "RSVP",
+    "section": "",
+    "text": "The AI x Health Conference is open to the Johns Hopkins community and invited guests.\n\nRegistration link coming soon. RSVP form and deadlines will be posted here. For early coordination — including speaker confirmations, panel logistics, and press access — email aihealthbluejay@gmail.com."
+  },
+  {
+    "objectID": "registration.html#register-to-attend",
+    "href": "registration.html#register-to-attend",
+    "title": "RSVP",
+    "section": "",
+    "text": "The AI x Health Conference is open to the Johns Hopkins community and invited guests.\n\nRegistration link coming soon. RSVP form and deadlines will be posted here. For early coordination — including speaker confirmations, panel logistics, and press access — email aihealthbluejay@gmail.com."
+  },
+  {
+    "objectID": "registration.html#whats-included",
+    "href": "registration.html#whats-included",
+    "title": "RSVP",
+    "section": "What’s Included",
+    "text": "What’s Included\n\nFull access to both days of programming\nBreakfast, lunch, and coffee breaks on both days\nDay 1 Networking Reception (4:50–5:50 pm at The Hub)\nDigital program and post-conference report"
+  },
+  {
+    "objectID": "registration.html#key-dates",
+    "href": "registration.html#key-dates",
+    "title": "RSVP",
     "section": "Key Dates",
-    "text": "Key Dates\n\n\n\nMilestone\nDate\n\n\n\n\nSubmissions open\n[DATE]\n\n\nSubmission deadline\n[DATE]\n\n\nAuthor notifications\n[DATE]\n\n\nFinal version due\n[DATE]\n\n\nConference\nApril 23–24, 2026"
+    "text": "Key Dates\n\n\n\nMilestone\nDate\n\n\n\n\nRSVP opens\nTBD\n\n\nRSVP closes\nTBD\n\n\nConference — Day 1\nThursday, April 23, 2026\n\n\nConference — Day 2\nFriday, April 24, 2026"
   },
   {
-    "objectID": "cfp.html#program-committee",
-    "href": "cfp.html#program-committee",
-    "title": "Call for Papers",
-    "section": "Program Committee",
-    "text": "Program Committee\n[COMMITTEE_LIST]"
-  },
-  {
-    "objectID": "cfp.html#questions",
-    "href": "cfp.html#questions",
-    "title": "Call for Papers",
+    "objectID": "registration.html#questions",
+    "href": "registration.html#questions",
+    "title": "RSVP",
     "section": "Questions?",
-    "text": "Questions?\nEmail [CFP_EMAIL]"
+    "text": "Questions?\nEmail aihealthbluejay@gmail.com."
   }
 ]
