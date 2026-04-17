@@ -1,0 +1,15 @@
+---
+title: "Harold Lehmann"
+subtitle: "Panelist — Day 2, Panel B"
+categories: [Panel B]
+---
+
+## Bio
+
+Harold Lehmann is a general pediatrician with doctoral training in biomedical informatics. He was the founding director of the JH informatics training programs, 2000–2020, which involved creating the Public Health Informatics Certificate. He is currently the informatics lead for the JH PCORnet PaTH…
+
+*[Full bio truncated in source brochure — pending final text.]*
+
+## Appearing On
+
+- **Panel B — Who Decides When the AI Decides?** (Day 2, 2:15 – 3:15 pm · Sheldon Hall)

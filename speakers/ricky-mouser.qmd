@@ -1,0 +1,15 @@
+---
+title: "Ricky Mouser"
+subtitle: "Panelist — Day 2, Panel B"
+categories: [Panel B]
+---
+
+## Bio
+
+Ricky Mouser is a Hecht-Levi Fellow at the Johns Hopkins Berman Institute of Bioethics. As a philosopher and applied statistician by training, he studies the social micropractices of AI research — the tiny, widespread conventions shaping development choices at a level most engineers don't consider…
+
+*[Full bio truncated in source brochure — pending final text.]*
+
+## Appearing On
+
+- **Panel B — Who Decides When the AI Decides?** (Day 2, 2:15 – 3:15 pm · Sheldon Hall)

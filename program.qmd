@@ -2,34 +2,110 @@
 title: "Program"
 ---
 
-## At a Glance
-
-[Download the printable program (PDF)](assets/docs/program.pdf)
+A two-day, cross-school summit on AI in health and medicine at Johns Hopkins. Schedule last updated **2026-04-17**.
 
 ## Day 1 — Thursday, April 23, 2026
 
-| Time | Session | Speakers |
-|------|---------|----------|
-| 08:30 | Registration & Breakfast | — |
-| 09:00 | Opening Remarks | [SPEAKER] |
-| 09:30 | Keynote: [TITLE] | [SPEAKER] |
-| 10:30 | Break | — |
-| 11:00 | Panel: [TITLE] | [PANEL] |
-| 12:30 | Lunch | — |
-| 14:00 | [SESSION] | [SPEAKER] |
-| 17:30 | Reception | — |
+**Theme:** *State of AI at Johns Hopkins*
+**Venue:** SON Auditorium · catering at The Hub
 
-## Day 2 — Friday, April 24, 2026
+| Time | Session | Lead / Location |
+|------|---------|-----------------|
+| 9:00 – 9:30 | Registration & Check-In | SON entrance |
+| 9:30 – 10:00 | Breakfast & Networking | The Hub |
+| 10:00 – 10:10 | Welcome & Opening Remarks | Brian Caffo |
+| 10:10 – 11:45 | **BJDF Working Group: Learning with AI** | Facilitator: Koumudi |
+| 11:45 – 12:00 | Summary & Key Takeaways | — |
+| 12:00 – 1:00 | Lunch | The Hub |
+| 1:00 – 1:05 | Welcome Back & Session Introduction | Moderator: Jin-sung Sur |
+| 1:05 – 2:05 | **Keynote 1 — AI as a Teammate** | [Robert Stevens](speakers/robert-stevens.qmd) |
+| 2:05 – 2:25 | Break | — |
+| 2:25 – 2:55 | **Keynote 2 — AI as a Decision System** | [Daniel Byrne](speakers/daniel-byrne.qmd) |
+| 2:55 – 3:00 | Break | — |
+| 3:00 – 3:30 | **Keynote 3 — AI as an Ethics Driver** | [Michael Rosen](speakers/michael-rosen.qmd) |
+| 3:30 – 3:35 | Break | — |
+| 3:35 – 4:35 | **Panel A — From Pilot to Practice** | Moderator: Hongrui Liu |
+| 4:35 – 4:50 | Day 1 Closing Remarks | Anthony Leung |
+| 4:50 – 5:50 | Networking Reception | The Hub |
 
-| Time | Session | Speakers |
-|------|---------|----------|
-| 09:00 | Keynote: [TITLE] | [SPEAKER] |
-| 10:30 | Break | — |
-| 11:00 | [SESSION] | [SPEAKER] |
-| 12:30 | Lunch & Poster Session | — |
-| 14:00 | [SESSION] | [SPEAKER] |
-| 16:30 | Closing Remarks | [SPEAKER] |
+### Panel A — From Pilot to Practice
+
+::: {.panel-block}
+Cross-cutting discussion on regulatory friction, clinician trust, EHR integration, and what Hopkins can do to shorten the translational runway. Builds on all four keynote themes.
+:::
+
+**Moderator:** Hongrui Liu
+
+**Panelists:** Robert Stevens · Daniel Byrne · Michael Rosen · Nestoras Mathioudakis · [Jose A Martin](speakers/jose-a-martin.qmd) · [David Rastall](speakers/david-rastall.qmd)
 
 ---
 
-*Schedule subject to change. Last updated: [DATE].*
+## Day 2 — Friday, April 24, 2026
+
+**Theme:** *Working Groups · Thematic Panels*
+**Venue:** Sheldon Hall · catering at W2008 · check-in at Daily Grind
+
+| Time | Session | Lead / Location |
+|------|---------|-----------------|
+| 9:30 – 10:00 | Arrival & Check-In | Daily Grind |
+| 10:00 – 10:15 | Welcome & Day 2 Overview | *[Conference Organizer — TBD]* |
+| 10:15 – 12:00 | **BJDF Panel: State of AI at Hopkins** | Moderator: Emaan Rashidi |
+| 12:00 – 1:00 | Lunch | Ekiben · W2008 |
+| 1:00 – 1:05 | Welcome Back & Panel Session Intro | Moderator: Jin-sung Sur |
+| 1:05 – 1:35 | **Keynote 4 — AI in Limited Resource Settings** | [Smisha Agarwal](speakers/smisha-agarwal.qmd) |
+| 1:35 – 1:40 | Break | — |
+| 1:40 – 2:10 | **Keynote 5 — AI in Clinical Practice & Surgery** | [Luis Ahumada](speakers/luis-ahumada.qmd) |
+| 2:10 – 2:15 | Break | — |
+| 2:15 – 3:15 | **Panel B — Who Decides When the AI Decides?** | Moderator: *[TBD]* |
+| 3:15 – 3:25 | Break | — |
+| 3:25 – 4:45 | **Panel C — Hopkins AI Working Groups Showcase** | Moderator: Chiara Barbati |
+| 4:45 – 5:00 | Conference Closing Remarks | Kwabena Aninkora |
+
+### BJDF Panel — State of AI at Hopkins
+
+::: {.panel-block}
+One representative per Hopkins school discusses current AI initiatives, opportunities, and challenges within their division. An **Idea Tank live poll** runs concurrently; responses feed into the Day 2 working-group discussions.
+:::
+
+**Moderator:** Emaan Rashidi · ~12 min per panelist + open Q&A
+
+| Representative | School |
+|---|---|
+| Paul Walsh | Carey Business School |
+| Rosemary Morgan | Bloomberg School of Public Health |
+| Celine Green | Bloomberg School of Public Health |
+| Olga Belogolova | School of Advanced International Studies |
+| Katherine Chretien | School of Medicine |
+| [Odia Kane](speakers/odia-kane.qmd) | Berman Institute of Bioethics |
+| Shawna Mudd | School of Nursing |
+| Leigh Montego | School of Nursing |
+| Terra Gargano | School of Education |
+
+### Panel B — Who Decides When the AI Decides?
+
+::: {.panel-block}
+Accountability in AI-assisted clinical judgment. Explores liability, override protocols, informed consent, and institutional governance when AI contributes to care decisions. Follows Agarwal's keynote on limited-resource settings; sets the stage for Panel C.
+:::
+
+**Moderator:** *[TBD]* · 45 min discussion + 15 min Q&A
+
+**Panelists:** [Ricky Mouser](speakers/ricky-mouser.qmd) · Smisha Agarwal · Risa Wolf · [Odia Kane](speakers/odia-kane.qmd) · Luis Ahumada · [Harold Lehmann](speakers/harold-lehmann.qmd)
+
+### Panel C — Hopkins AI Working Groups Showcase
+
+::: {.panel-block}
+Representatives from Hopkins' key AI-focused working groups share current initiatives, ongoing work, and areas for cross-group collaboration. Brief spotlight per group, then open discussion.
+:::
+
+**Moderator:** Chiara Barbati · ~10 min per group + 20 min open Q&A
+
+| Working Group | Focus |
+|---|---|
+| **Armstrong AI** (Rep: Shannon) | AI innovation and diagnostic excellence initiatives out of the Armstrong Institute |
+| **Centre for Global Digital Health** | Global digital health delivery, systems strengthening, mobile-health research |
+| **CDHAI** — Center for Data-Driven Health & AI | Data science and AI applications advancing clinical care and operations |
+| **HBHI** — Hopkins Business of Health Initiative | Cross-school collaboration on health economics, policy, and the business of health |
+
+---
+
+*Printable program will be posted closer to the event.*

@@ -1,20 +1,56 @@
 ---
-title: "About"
+title: "About the Conference"
 ---
 
-## The Conference
+## Mission
 
-[CONFERENCE_DESCRIPTION — 2–3 paragraphs on mission, scope, audience]
+The AI x Health Conference is a **cross-school collaboration** hosted by the Public Health AI Society, Digital Health Society, Med AI, SOTAS, and AIC. The summit brings together researchers, faculty, clinicians, and innovators from across Johns Hopkins.
+
+- **Day 1** surveys current AI work at Hopkins through a working group and keynote addresses.
+- **Day 2** turns outward to cross-school governance questions and working-group showcases.
+
+## Two Days, One Conversation
+
+### Day 1 — State of AI at Johns Hopkins
+*Thursday, April 23 · SON Auditorium*
+
+Day 1 opens with the **BJDF Working Group on Learning with AI**, followed by three keynote frames for AI in clinical practice:
+
+- AI as a Teammate (Robert Stevens)
+- AI as a Decision System (Daniel Byrne)
+- AI as an Ethics Driver (Michael Rosen)
+
+The day closes with **Panel A — From Pilot to Practice**, a cross-cutting discussion on regulatory friction, clinician trust, EHR integration, and what Hopkins can do to shorten the translational runway.
+
+### Day 2 — Cross-School Governance & Working Groups
+*Friday, April 24 · Sheldon Hall*
+
+Day 2 opens with the **BJDF Panel** — one representative from each Hopkins school speaking to current AI initiatives and challenges in their division. An **Idea Tank live poll** runs concurrently, feeding into the afternoon's discussions.
+
+Afternoon programming: two keynotes (Smisha Agarwal on limited-resource settings; Luis Ahumada on clinical practice & surgical innovation), **Panel B — Who Decides When the AI Decides?** on AI accountability, and **Panel C** showcasing four Hopkins AI working groups.
 
 ## Organizers
 
-[ORGANIZER_LIST — names, titles, affiliations]
+Organized by five Johns Hopkins student & trainee organizations:
 
-## Host Institutions
+| Abbreviation | Organization |
+|---|---|
+| **PHAIS** | Public Health AI Society |
+| **DHS** | Digital Health Society |
+| **MedAI** | Med AI |
+| **SOTAS** | SOTAS |
+| **AIC** | AIC |
 
-- Johns Hopkins University
-- [CO_HOSTS]
+## Sponsors & Partners
+
+- **DSAI**
+- **BSPH Student Assembly**
+- **Centre of Social Concern**
+
+## Moderators
+
+Koumudi · Jin-sung Sur · Hongrui Liu · Emaan Rashidi · Chiara Barbati
 
 ## Contact
 
-For questions: [CONTACT_EMAIL]
+General inquiries, speaker coordination, and press: [aihealthbluejay@gmail.com](mailto:aihealthbluejay@gmail.com)

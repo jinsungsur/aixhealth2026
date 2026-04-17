@@ -1,15 +1,15 @@
 ---
-title: "Speakers"
+title: "Speakers, Panelists & Moderators"
 listing:
   contents: "[!index]*.qmd"
   type: grid
   grid-columns: 3
-  fields: [image, title, subtitle]
-  sort: "title"
+  fields: [title, subtitle, categories]
+  sort: "categories desc"
   sort-ui: false
-  filter-ui: false
-  image-height: "240px"
+  filter-ui: true
+  categories: true
 page-layout: full
 ---
 
-Our 2026 speakers span academic medicine, AI research, industry, and policy.
+Our 2026 speakers and panelists span the Johns Hopkins schools of Medicine, Public Health, Nursing, Business, and Bioethics — plus visiting experts on clinical deployment, governance, and global health. Short bios below; additional panelists are listed in the [Program](../program.qmd).

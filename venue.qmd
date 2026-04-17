@@ -1,35 +1,48 @@
 ---
-title: "Venue, Travel & Lodging"
+title: "Venues"
 ---
 
-## Venue
+The conference uses **two Johns Hopkins venues** — one per day.
 
-**[VENUE_NAME]**
-[STREET_ADDRESS]
-Baltimore, MD [ZIP]
+## Day 1 — SON Auditorium
 
-[View on Google Maps]([MAP_LINK])
+**Thursday, April 23, 2026**
+School of Nursing, Johns Hopkins University
+Baltimore, MD
 
-## Getting There
+- **Check-in:** SON entrance (9:00–9:30)
+- **Sessions:** SON Auditorium
+- **Catering (breakfast, lunch, reception):** The Hub
+
+## Day 2 — Sheldon Hall
+
+**Friday, April 24, 2026**
+Johns Hopkins University
+Baltimore, MD
+
+- **Check-in:** Daily Grind (9:30–10:00)
+- **Sessions:** Sheldon Hall
+- **Catering (lunch):** Ekiben catering served at W2008
+
+## Getting to Johns Hopkins
 
 ### By Air
-Baltimore/Washington International Airport (BWI) is ~30 min from the venue. Ronald Reagan Washington National (DCA) is ~1 hr 15 min.
+
+- **Baltimore/Washington International (BWI)** — ~30 min to campus
+- **Ronald Reagan Washington National (DCA)** — ~1 hr 15 min to campus
 
 ### By Train
-Baltimore Penn Station (Amtrak, MARC) — ~[N] min to venue by taxi or light rail.
+
+**Baltimore Penn Station** (Amtrak, MARC) — short taxi / light rail ride to campus.
 
 ### Parking
-[PARKING_INFO]
 
-## Recommended Lodging
+Information for attendees driving to campus will be posted closer to the event.
 
-| Hotel | Distance | Approx. Rate | Booking |
-|-------|----------|--------------|---------|
-| [HOTEL_1] | [X] min walk | $[RATE] | [LINK] |
-| [HOTEL_2] | [X] min walk | $[RATE] | [LINK] |
+## Accessibility
 
-*Room block deadline: [DATE]*
+For accommodation requests, please contact [aihealthbluejay@gmail.com](mailto:aihealthbluejay@gmail.com) at least two weeks before the conference.
 
-## Dining Near the Venue
+## Lodging
 
-[LOCAL_RECOMMENDATIONS]
+Baltimore has a range of hotels near Johns Hopkins campuses. A curated list will be posted closer to the event. For questions about group rates or recommended hotels, email [aihealthbluejay@gmail.com](mailto:aihealthbluejay@gmail.com).

@@ -8,12 +8,11 @@ project:
     - "speakers/*.qmd"
     - "venue.qmd"
     - "registration.qmd"
-    - "cfp.qmd"
     - "sponsors.qmd"
 
 website:
   title: "AI x Health Conference 2026"
-  description: "Johns Hopkins University — April 23–24, 2026"
+  description: "A cross-school Johns Hopkins summit on AI in health and medicine · April 23–24, 2026"
   site-url: "https://jinsungsur.github.io/aixhealth2026/"
   repo-url: "https://github.com/jinsungsur/aixhealth2026"
   repo-actions: [edit, issue]
@@ -36,13 +35,12 @@ website:
       - href: venue.qmd
         text: Venue
       - href: registration.qmd
-        text: Register
-      - href: cfp.qmd
-        text: Call for Papers
+        text: RSVP
       - href: sponsors.qmd
-        text: Sponsors
+        text: Partners
   page-footer:
     left: "© 2026 AI x Health Conference · Johns Hopkins University"
+    center: "Contact: [aihealthbluejay@gmail.com](mailto:aihealthbluejay@gmail.com)"
     right: "Built with [Quarto](https://quarto.org)"
   open-graph: true
   twitter-card: true
@@ -55,3 +53,8 @@ format:
     toc-depth: 3
     link-external-newwindow: true
     anchor-sections: true
+    include-in-header:
+      text: |
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@600;700&family=Work+Sans:ital,wght@0,400;0,500;0,700;1,400&family=Roboto+Slab:wght@700&display=swap" rel="stylesheet">

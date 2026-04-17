@@ -1,23 +1,114 @@
-/* AI x Health 2026 — custom overrides */
-/* Colors, spacing, and typography tweaks live here.
-   Match brand palette from Conference.jpeg / Conference 2.jpeg posters once finalized. */
+/* AI x Health 2026 — locked design tokens
+   Palette and fonts per Phase 1 extraction (2026-04-17). */
 
 :root {
-  /* JHU brand blue (placeholder — confirm against poster palette) */
-  --bs-primary: #002D72;
-  --bs-link-color: #002D72;
+  --aihc-navy: #002D72;         /* Hopkins primary — Phase 1 lock */
+  --aihc-navy-deep: #0A2958;    /* Poster secondary navy */
+  --aihc-red: #AB3335;          /* Accent red (Save-the-Date) */
+  --aihc-paper: #FEFEFE;
+
+  --bs-primary: var(--aihc-navy);
+  --bs-link-color: var(--aihc-navy);
+  --bs-link-hover-color: var(--aihc-red);
 }
 
-.navbar-brand {
-  font-weight: 600;
+body {
+  font-family: "Work Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  background: var(--aihc-paper);
+  color: #1a1a1a;
 }
 
-/* Hero spacing on landing page */
-h1.title {
-  margin-top: 1.5rem;
+h1, h2, h3, h4, h5, h6,
+.navbar-brand, .navbar-title {
+  font-family: "Oswald", "Work Sans", sans-serif;
+  letter-spacing: 0.01em;
+  color: var(--aihc-navy);
+}
+
+h1 { font-weight: 700; }
+h2 { font-weight: 700; border-bottom: 3px solid var(--aihc-navy); padding-bottom: 0.3rem; }
+h3 { font-weight: 600; }
+
+.navbar { background-color: var(--aihc-navy) !important; }
+.navbar-brand, .navbar .nav-link, .navbar-title { color: #fff !important; }
+.navbar .nav-link:hover { color: #ffd966 !important; }
+
+.btn-primary {
+  background-color: var(--aihc-navy);
+  border-color: var(--aihc-navy);
+}
+.btn-primary:hover {
+  background-color: var(--aihc-navy-deep);
+  border-color: var(--aihc-navy-deep);
+}
+.btn-outline-primary {
+  color: var(--aihc-navy);
+  border-color: var(--aihc-navy);
+}
+.btn-outline-primary:hover {
+  background-color: var(--aihc-navy);
+  color: #fff;
+}
+
+/* Landing-page hero */
+.hero {
+  background: linear-gradient(135deg, var(--aihc-navy) 0%, var(--aihc-navy-deep) 100%);
+  color: #fff;
+  padding: 3.5rem 2rem;
+  border-radius: 8px;
+  margin-bottom: 2rem;
+}
+.hero h1, .hero h2, .hero p { color: #fff; border: none; }
+.hero .eyebrow {
+  font-family: "Roboto Slab", serif;
+  font-weight: 700;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  font-size: 0.85rem;
+  opacity: 0.85;
+}
+.hero .date {
+  font-family: "Oswald", sans-serif;
+  font-size: 1.3rem;
+  color: #ffd966;
+}
+
+/* Program schedule tables */
+table {
+  font-size: 0.95rem;
+}
+table thead {
+  background-color: var(--aihc-navy);
+  color: #fff;
+}
+table thead th { color: #fff !important; }
+table tbody tr:nth-child(even) { background-color: #f5f6fa; }
+
+/* Speaker listing cards */
+.quarto-listing .card {
+  border: 1px solid #e0e0e0;
+  transition: transform 0.15s, box-shadow 0.15s;
+}
+.quarto-listing .card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 45, 114, 0.15);
+}
+.quarto-listing .card-title {
+  font-family: "Oswald", sans-serif;
+  color: var(--aihc-navy);
+}
+
+/* Panel / section emphasis blocks */
+.panel-block {
+  border-left: 4px solid var(--aihc-red);
+  padding: 0.75rem 1rem;
+  margin: 1rem 0;
+  background: #fff7f7;
 }
 
 .btn-lg {
   margin-right: 0.5rem;
   margin-top: 0.5rem;
+  font-family: "Oswald", sans-serif;
+  letter-spacing: 0.05em;
 }

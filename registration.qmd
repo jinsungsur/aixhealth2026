@@ -1,37 +1,31 @@
 ---
-title: "Registration"
+title: "RSVP"
 ---
 
-## Register Now
+## Register to Attend
 
-[Register →]([FORM_LINK]){.btn .btn-primary .btn-lg}
+The AI x Health Conference is open to the Johns Hopkins community and invited guests.
 
-## Pricing
-
-| Category | Early Bird (by [DATE]) | Regular | On-Site |
-|----------|-----------------------|---------|---------|
-| Faculty / Industry | $[PRICE] | $[PRICE] | $[PRICE] |
-| Postdoc / Trainee | $[PRICE] | $[PRICE] | $[PRICE] |
-| Student | $[PRICE] | $[PRICE] | $[PRICE] |
-| JHU Affiliate | [PRICE] | [PRICE] | [PRICE] |
+::: {.panel-block}
+**Registration link coming soon.** RSVP form and deadlines will be posted here. For early coordination — including speaker confirmations, panel logistics, and press access — email [aihealthbluejay@gmail.com](mailto:aihealthbluejay@gmail.com).
+:::
 
 ## What's Included
 
 - Full access to both days of programming
-- Breakfast, lunch, and coffee breaks
-- Networking reception (Day 1 evening)
-- Conference program and materials
+- Breakfast, lunch, and coffee breaks on both days
+- Day 1 Networking Reception (4:50–5:50 pm at The Hub)
+- Digital program and post-conference report
 
-## Deadlines
+## Key Dates
 
-- **Early bird registration closes:** [DATE]
-- **Regular registration closes:** [DATE]
-- **Abstract / poster submission:** [DATE] (see [Call for Papers](cfp.qmd))
-
-## Cancellation Policy
-
-[POLICY_TEXT]
+| Milestone | Date |
+|-----------|------|
+| RSVP opens | *TBD* |
+| RSVP closes | *TBD* |
+| Conference — Day 1 | Thursday, April 23, 2026 |
+| Conference — Day 2 | Friday, April 24, 2026 |
 
 ## Questions?
 
-Email [REGISTRATION_EMAIL]
+Email [aihealthbluejay@gmail.com](mailto:aihealthbluejay@gmail.com).

@@ -1,39 +1,77 @@
 ---
-title: "AI x Health Conference 2026"
+title: "AI x Health Conference"
 subtitle: "Johns Hopkins University · April 23–24, 2026"
 toc: false
 page-layout: full
 ---
 
-## [CONFERENCE_TAGLINE]
+::: {.hero}
 
-A two-day convening at Johns Hopkins University on the frontier of artificial intelligence in health and medicine.
+::: {.eyebrow}
+Johns Hopkins University · April 2026
+:::
+
+# AI x Health Conference
+
+::: {.date}
+April 23–24, 2026 · SON Auditorium (Day 1) · Sheldon Hall (Day 2)
+:::
+
+A cross-school Johns Hopkins summit bringing together researchers, faculty, clinicians, and innovators from across the university.
+
+[RSVP →](registration.qmd){.btn .btn-light .btn-lg}
+[View Program →](program.qmd){.btn .btn-outline-light .btn-lg}
+
+:::
+
+## About the Summit
+
+Hosted by the **Public Health AI Society**, **Digital Health Society**, **Med AI**, **SOTAS**, and **AIC**, the summit brings together researchers, faculty, clinicians, and innovators from across Johns Hopkins.
+
+- **Day 1** surveys current AI work at Hopkins through a working group and keynote addresses.
+- **Day 2** turns outward to cross-school governance questions and working-group showcases.
+
+## At a Glance
 
 ::: {.grid}
 
 ::: {.g-col-12 .g-col-md-6}
-### When
-**April 23–24, 2026**
+### Day 1 — Thursday, April 23
+**SON Auditorium**  · The Hub (catering)
+
+State of AI at Johns Hopkins — BJDF working group, three keynotes, and Panel A on moving AI from pilot to practice.
+
+[Day 1 schedule →](program.qmd#day-1-thursday-april-23-2026)
 :::
 
 ::: {.g-col-12 .g-col-md-6}
-### Where
-**[VENUE_NAME]**
-Baltimore, Maryland
+### Day 2 — Friday, April 24
+**Sheldon Hall**  · W2008 (catering)
+
+Cross-school governance — BJDF Panel with one representative per Hopkins school, two keynotes, Panel B on AI accountability, and Panel C showcasing Hopkins AI working groups.
+
+[Day 2 schedule →](program.qmd#day-2-friday-april-24-2026)
 :::
 
 :::
 
-[Register →](registration.qmd){.btn .btn-primary .btn-lg}
-[View Program →](program.qmd){.btn .btn-outline-primary .btn-lg}
+## Featured Keynotes
 
----
+Five keynote speakers across two days:
 
-## Highlights
+- **Robert Stevens** — *AI as a Teammate*
+- **Daniel Byrne** — *AI as a Decision System*
+- **Michael Rosen** — *AI as an Ethics Driver*
+- **Smisha Agarwal** — *AI in Limited Resource Settings*
+- **Luis Ahumada** — *AI in Clinical Practice & Surgery*
 
-- **[N] keynote speakers** from academia, industry, and clinical practice
-- **[N] breakout sessions** across AI research, clinical deployment, and policy
-- **Student poster session** — [SUBMISSION_DEADLINE]
-- **Networking reception** — evening of Day 1
+[See all speakers →](speakers/index.qmd){.btn .btn-outline-primary}
 
-[Learn more about the conference →](about.qmd)
+## Organized & Sponsored By
+
+::: {.panel-block}
+**Organized by:** PHAIS · DHS · MedAI · SOTAS · AIC
+**Sponsored by:** DSAI · BSPH Student Assembly · Centre of Social Concern
+:::
+
+[Contact us](mailto:aihealthbluejay@gmail.com) · [aihealthbluejay@gmail.com](mailto:aihealthbluejay@gmail.com)

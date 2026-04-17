@@ -1,39 +1,32 @@
 ---
-title: "Sponsors"
+title: "Organizers, Partners & Sponsors"
 ---
 
-## Our Supporters
+## Organized By
 
-AI x Health 2026 is made possible by the generous support of the following organizations.
+The AI x Health Conference is convened by five Johns Hopkins student and trainee organizations working across the School of Medicine, Bloomberg School of Public Health, School of Nursing, Carey Business School, and SAIS:
 
-### Platinum
+- **PHAIS** — Public Health AI Society
+- **DHS** — Digital Health Society
+- **MedAI**
+- **SOTAS**
+- **AIC**
 
-[LOGO_ROW]
+## Sponsors
 
-### Gold
+- **DSAI**
+- **BSPH Student Assembly**
+- **Centre of Social Concern**
 
-[LOGO_ROW]
+## Partner Working Groups (featured on Day 2, Panel C)
 
-### Silver
-
-[LOGO_ROW]
-
-### Community Partners
-
-[LOGO_ROW]
+- **Armstrong AI** — Armstrong Institute Center for Diagnostic Excellence
+- **Centre for Global Digital Health**
+- **CDHAI** — Center for Data-Driven Health & AI
+- **HBHI** — Hopkins Business of Health Initiative
 
 ---
 
-## Become a Sponsor
+## Supporting the Conference
 
-Interested in sponsoring? Download the [sponsor prospectus](assets/docs/sponsor-prospectus.pdf) or email [SPONSOR_EMAIL].
-
-### Tier Benefits
-
-| Benefit | Platinum | Gold | Silver |
-|---------|:--------:|:----:|:------:|
-| Logo on website | ✓ | ✓ | ✓ |
-| Logo in program | Full page | Half page | Quarter page |
-| Exhibit booth | ✓ | ✓ | — |
-| Complimentary registrations | [N] | [N] | [N] |
-| Speaking slot | ✓ | — | — |
+Interested in sponsoring or co-hosting future AI x Health convenings? Contact the organizing committee at [aihealthbluejay@gmail.com](mailto:aihealthbluejay@gmail.com).
